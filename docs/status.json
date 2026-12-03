@@ -1,23 +1,27 @@
 {
   "state": "partial",
-  "last_attempt": "2026-12-01T19:29:27.966254+00:00",
-  "last_success": "2026-12-01T19:29:27.966254+00:00",
-  "message": "30 upcoming events",
+  "last_attempt": "2026-12-03T00:39:22.981348+00:00",
+  "last_success": "2026-12-03T00:39:22.981348+00:00",
+  "message": "33 upcoming events",
   "warnings": [
-    "Eventbrite: discovery page unavailable",
+    "Extraction request budget reached",
     "Facebook: event page unavailable",
+    "Free web search unavailable",
     "Gemini extraction unavailable (HTTP 503)",
     "Gemini extraction unavailable (network error)",
     "Gemini model gemini-2.5-flash unavailable; used gemini-3.8-flash",
     "Gemini rate limit reached",
-    "LinkedIn: event page unavailable",
     "Page budget reached; some sources await the next run",
     "Some events retained from earlier checks",
-    "hack-scout-delta.vercel.app: event page unavailable",
+    "coderscup26.com: event page unavailable",
+    "csopakistan.com: event page unavailable",
+    "devday26.com: event page unavailable",
     "instagram.com: event page unavailable",
-    "internationalconferencealerts.com: event page unavailable"
+    "internationalconferencealerts.com: event page unavailable",
+    "pakistanhackathons.com: event page unavailable",
+    "ticketwala.pk: event page unavailable"
   ],
-  "pages_checked": 43,
-  "llm_calls": 29,
-  "search_credits_reserved": 8
+  "pages_checked": 49,
+  "llm_calls": 30,
+  "search_credits_reserved": 16
 }

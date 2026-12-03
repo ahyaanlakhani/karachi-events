@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-01T19:29:27.966254+00:00",
+  "generated_at": "2026-12-03T00:39:22.981348+00:00",
   "timezone": "Asia/Karachi",
   "events": [
     {
@@ -95,65 +95,6 @@
       "extraction": "jsonld"
     },
     {
-      "id": "0a0820ccb8cf1a49",
-      "title": "Tokenization was the Beginning. Agentic Capital Markets is the endgame",
-      "start": "2026-12-02T20:00:00+05:00",
-      "end": "2026-12-02T21:00:00+05:00",
-      "time_known": true,
-      "venue": "Online",
-      "format": "online",
-      "organizer": "LFDT Pakistan",
-      "description": "Join us for a webinar with Brickken, an LFDT general member, on building Agentic Capital Markets. Tokenization has made financial assets programmable. What",
-      "categories": [
-        "Agents"
-      ],
-      "cost": "Cost not listed",
-      "is_free": null,
-      "student_only": false,
-      "source_url": "https://www.meetup.com/lfdt-pakistan/events/317457119",
-      "source_name": "Meetup",
-      "registration_url": "https://www.meetup.com/lfdt-pakistan/events/317457119/",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
-      "confidence": 90,
-      "first_seen": "2026-11-18T10:17:48.558575+00:00",
-      "last_checked": "2026-12-01T19:29:27.966254+00:00",
-      "sources": [
-        "https://www.meetup.com/lfdt-pakistan/events/317457119"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "49f50183782de728",
-      "title": "2 Hours to Freedom: Build a Job Hunt AI Agent with Claude",
-      "start": "2026-12-03T03:00:00+05:00",
-      "end": "2026-12-03T04:00:00+05:00",
-      "time_known": true,
-      "venue": "Online",
-      "format": "online",
-      "organizer": "Karachi Startup: Idea to IPO",
-      "description": "There are many groups promoting this event. Our meetup group is participating by promoting this event. This event is organized by Albert's List. This is",
-      "categories": [
-        "AI/ML",
-        "Agents"
-      ],
-      "cost": "Cost not listed",
-      "is_free": null,
-      "student_only": false,
-      "source_url": "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317378818",
-      "source_name": "Meetup",
-      "registration_url": "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317378818/",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
-      "confidence": 90,
-      "first_seen": "2026-11-18T10:17:48.558575+00:00",
-      "last_checked": "2026-12-01T19:29:27.966254+00:00",
-      "sources": [
-        "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317378818"
-      ],
-      "extraction": "jsonld"
-    },
-    {
       "id": "bf9ef9f924decc8c",
       "title": "The Principal Dev – Masterclass for Tech Leads",
       "start": "2026-12-03T05:00:00+05:00",
@@ -205,7 +146,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-18T10:17:48.558575+00:00",
-      "last_checked": "2026-12-01T19:29:27.966254+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
       "sources": [
         "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317352309"
       ],
@@ -265,11 +206,70 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-20T10:08:13.566149+00:00",
-      "last_checked": "2026-12-01T19:29:27.966254+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
       "sources": [
         "https://www.eventbrite.com/e/the-cost-of-artificial-intelligence-tickets-2004736939151"
       ],
       "extraction": "jsonld"
+    },
+    {
+      "id": "836c1860d18b67c0",
+      "title": "Free Prompt Engineering: Get Better Results from AI Free Workshop",
+      "start": "2026-12-05T11:00:00+05:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Karachi",
+      "format": "in-person",
+      "organizer": "",
+      "description": "A workshop focused on prompt engineering techniques to get better results from AI.",
+      "categories": [
+        "AI/ML",
+        "Emerging Tech"
+      ],
+      "cost": "Free",
+      "is_free": true,
+      "student_only": false,
+      "source_url": "https://allevents.in/karachi/technology",
+      "source_name": "allevents.in",
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
+      "confidence": 55,
+      "first_seen": "2026-12-03T00:39:22.981348+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
+      "sources": [
+        "https://allevents.in/karachi/technology"
+      ],
+      "extraction": "llm"
+    },
+    {
+      "id": "836c1860d18b67c0",
+      "title": "Free Prompt Engineering: Get Better Results from AI Free Workshop",
+      "start": "2026-12-05T11:00:00+05:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Karachi",
+      "format": "in-person",
+      "organizer": "",
+      "description": "A hands-on workshop designed to help participants improve their prompting skills and results with AI tools.",
+      "categories": [
+        "AI/ML"
+      ],
+      "cost": "Free",
+      "is_free": true,
+      "student_only": false,
+      "source_url": "https://allevents.in/karachi/artificial-intelligence",
+      "source_name": "allevents.in",
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
+      "confidence": 55,
+      "first_seen": "2026-12-03T00:39:22.981348+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
+      "sources": [
+        "https://allevents.in/karachi/artificial-intelligence"
+      ],
+      "extraction": "llm"
     },
     {
       "id": "1e2540ada74d8976",
@@ -295,36 +295,36 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-29T10:35:50.175585+00:00",
-      "last_checked": "2026-12-01T19:29:27.966254+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
       "sources": [
         "https://luma.com/oce9sxcp"
       ],
       "extraction": "jsonld"
     },
     {
-      "id": "758bee7b34335810",
-      "title": "Global AI Impact Congress 2026",
-      "start": "2026-12-09T09:00:00+05:00",
-      "end": null,
+      "id": "c3b58aa3bcee0ffb",
+      "title": "Free MERN Stack: Build Full E-Commerce Web Apps Free Workshop",
+      "start": "2026-12-06T11:00:00+05:00",
+      "end": "2026-12-06T12:00:00+05:00",
       "time_known": true,
-      "venue": "Pc Hotel Karachi, Karachi",
+      "venue": "Karachi",
       "format": "in-person",
       "organizer": "",
-      "description": "A major conference exploring the impact and development of artificial intelligence.",
+      "description": "A technical workshop covering full-stack e-commerce web application development using the MERN stack.",
       "categories": [
-        "AI/ML"
+        "Emerging Tech"
       ],
-      "cost": "Cost not listed",
-      "is_free": null,
+      "cost": "Free",
+      "is_free": true,
       "student_only": false,
       "source_url": "https://allevents.in/karachi/technology",
       "source_name": "allevents.in",
       "registration_url": "",
       "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
-      "first_seen": "2026-11-07T08:53:21.344000+00:00",
-      "last_checked": "2026-11-11T09:32:11.501930+00:00",
+      "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
+      "confidence": 55,
+      "first_seen": "2026-12-03T00:39:22.981348+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
       "sources": [
         "https://allevents.in/karachi/technology"
       ],
@@ -339,7 +339,36 @@
       "venue": "Pc Hotel Karachi, Karachi",
       "format": "in-person",
       "organizer": "",
-      "description": "A congress exploring global developments and the impact of artificial intelligence.",
+      "description": "A congress dedicated to artificial intelligence developments and impact.",
+      "categories": [
+        "AI/ML"
+      ],
+      "cost": "Cost not listed",
+      "is_free": null,
+      "student_only": false,
+      "source_url": "https://allevents.in/karachi/technology",
+      "source_name": "allevents.in",
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
+      "confidence": 55,
+      "first_seen": "2026-11-07T08:53:21.344000+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
+      "sources": [
+        "https://allevents.in/karachi/technology"
+      ],
+      "extraction": "llm"
+    },
+    {
+      "id": "758bee7b34335810",
+      "title": "Global AI Impact Congress 2026",
+      "start": "2026-12-09T09:00:00+05:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Pc Hotel Karachi, Karachi",
+      "format": "in-person",
+      "organizer": "",
+      "description": "An artificial intelligence conference discussing industry trends and AI impact.",
       "categories": [
         "AI/ML"
       ],
@@ -350,12 +379,41 @@
       "source_name": "allevents.in",
       "registration_url": "",
       "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
+      "confidence": 55,
       "first_seen": "2026-11-07T08:53:21.344000+00:00",
-      "last_checked": "2026-11-07T08:53:21.344000+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
       "sources": [
         "https://allevents.in/karachi/artificial-intelligence"
+      ],
+      "extraction": "llm"
+    },
+    {
+      "id": "758bee7b34335810",
+      "title": "Global AI Impact Congress 2026",
+      "start": "2026-12-09T09:00:00+05:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Pc Hotel Karachi, Karachi",
+      "format": "in-person",
+      "organizer": "",
+      "description": "Global AI Impact Congress 2026 convenes in Karachi to discuss artificial intelligence developments and impact.",
+      "categories": [
+        "AI/ML"
+      ],
+      "cost": "Cost not listed",
+      "is_free": null,
+      "student_only": false,
+      "source_url": "https://allevents.in/karachi/ned-alumni-convention-2026/200031159240314",
+      "source_name": "allevents.in",
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
+      "confidence": 55,
+      "first_seen": "2026-12-03T00:39:22.981348+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
+      "sources": [
+        "https://allevents.in/karachi/ned-alumni-convention-2026/200031159240314"
       ],
       "extraction": "llm"
     },
@@ -379,8 +437,8 @@
       "source_name": "dev.events",
       "registration_url": "",
       "verification": "unverified",
-      "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI. Confirm access from Pakistan with the organizer.",
-      "confidence": 55,
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-13T09:39:53.587016+00:00",
       "last_checked": "2026-12-01T19:29:27.966254+00:00",
       "sources": [
@@ -411,7 +469,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-24T12:36:17.076093+00:00",
-      "last_checked": "2026-12-01T19:29:27.966254+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
       "sources": [
         "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317007248"
       ],
@@ -440,7 +498,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-13T09:39:53.587016+00:00",
-      "last_checked": "2026-12-01T19:29:27.966254+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
       "sources": [
         "https://dev.events/conferences/grain-zap-global-innovation-challenge-2026-4xlavo1f"
       ],
@@ -469,7 +527,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-30T11:48:18.928508+00:00",
-      "last_checked": "2026-12-01T19:29:27.966254+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
       "sources": [
         "https://karachi.aitinkerers.org/p/ai-tinkerers-karachi-december-demo-meetup"
       ],
@@ -498,7 +556,7 @@
       "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
       "confidence": 55,
       "first_seen": "2026-10-18T07:17:04.362179+00:00",
-      "last_checked": "2026-12-01T19:29:27.966254+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
       "sources": [
         "https://www.pim.com.pk/courses-scheduled-at-pim-karachi"
       ],
@@ -528,7 +586,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-23T10:53:07.076192+00:00",
-      "last_checked": "2026-12-01T19:29:27.966254+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
       "sources": [
         "https://dev.events/conferences/apex-online-hackathon-2026-durj-yzz"
       ],
@@ -557,7 +615,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-28T10:35:04.760013+00:00",
-      "last_checked": "2026-12-01T19:29:27.966254+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
       "sources": [
         "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317437851"
       ],
@@ -567,12 +625,12 @@
       "id": "924dee02fcf16439",
       "title": "2 Hours to Freedom: Build Your Personal Brand with AI",
       "start": "2026-12-18T03:00:00+05:00",
-      "end": null,
+      "end": "2026-12-18T04:00:00+05:00",
       "time_known": true,
       "venue": "Online",
       "format": "online",
       "organizer": "Karachi Startup: Idea to IPO",
-      "description": "Discover how you can build your personal website and blog with AI. ### Your career deserves more than a résumé. Your expertise deserves an audience. You'",
+      "description": "There are many groups promoting this event. Our meetup group is participating by promoting this event. This event is organized by Albert's List. This is",
       "categories": [
         "AI/ML"
       ],
@@ -586,7 +644,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-01T19:29:27.966254+00:00",
-      "last_checked": "2026-12-01T19:29:27.966254+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
       "sources": [
         "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317640499"
       ],
@@ -616,7 +674,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-27T10:58:31.117594+00:00",
-      "last_checked": "2026-12-01T19:29:27.966254+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
       "sources": [
         "https://www.meetup.com/aws-ug-karachi/events/317063802"
       ],
@@ -646,7 +704,7 @@
       "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
       "confidence": 55,
       "first_seen": "2026-10-18T07:17:04.362179+00:00",
-      "last_checked": "2026-12-01T19:29:27.966254+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
       "sources": [
         "https://www.pim.com.pk/courses-scheduled-at-pim-karachi"
       ],
@@ -676,9 +734,39 @@
       "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
       "confidence": 55,
       "first_seen": "2026-10-18T07:17:04.362179+00:00",
-      "last_checked": "2026-12-01T19:29:27.966254+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
       "sources": [
         "https://www.pim.com.pk/product/agentic-ai-karachi"
+      ],
+      "extraction": "llm"
+    },
+    {
+      "id": "e7dc3e503b155d0c",
+      "title": "Power & Alternative Energy Asia",
+      "start": "2026-12-31T18:30:00+05:00",
+      "end": null,
+      "time_known": true,
+      "venue": "Karachi",
+      "format": "in-person",
+      "organizer": "",
+      "description": "An event focusing on power generation and sustainable alternative energy technologies.",
+      "categories": [
+        "Sustainability",
+        "Emerging Tech"
+      ],
+      "cost": "Cost not listed",
+      "is_free": null,
+      "student_only": false,
+      "source_url": "https://allevents.in/karachi/technology",
+      "source_name": "allevents.in",
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
+      "confidence": 55,
+      "first_seen": "2026-12-03T00:39:22.981348+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
+      "sources": [
+        "https://allevents.in/karachi/technology"
       ],
       "extraction": "llm"
     },
@@ -707,11 +795,41 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-07T08:53:21.344000+00:00",
-      "last_checked": "2026-12-01T19:29:27.966254+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
       "sources": [
         "https://aiseason.tech/"
       ],
       "extraction": "jsonld"
+    },
+    {
+      "id": "b673c1bb29d37aaa",
+      "title": "AI Mustaqbil Hackathon",
+      "start": "2027-01-01T00:00:00+05:00",
+      "end": "2027-01-01T23:59:59+05:00",
+      "time_known": false,
+      "venue": "Dastgir Colony, Sindh, Pakistan, Karachi",
+      "format": "in-person",
+      "organizer": "",
+      "description": "A hackathon centered on artificial intelligence solutions.",
+      "categories": [
+        "AI/ML",
+        "Emerging Tech"
+      ],
+      "cost": "Cost not listed",
+      "is_free": null,
+      "student_only": false,
+      "source_url": "https://allevents.in/karachi/technology",
+      "source_name": "allevents.in",
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
+      "confidence": 55,
+      "first_seen": "2026-11-07T08:53:21.344000+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
+      "sources": [
+        "https://allevents.in/karachi/technology"
+      ],
+      "extraction": "llm"
     },
     {
       "id": "b673c1bb29d37aaa",
@@ -738,7 +856,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-27T10:58:31.117594+00:00",
-      "last_checked": "2026-12-01T19:29:27.966254+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
       "sources": [
         "https://allevents.in/karachi/ai-mustaqbil-hackathon/200030962024350"
       ],
@@ -753,37 +871,7 @@
       "venue": "Dastgir Colony, Sindh, Pakistan, Karachi",
       "format": "in-person",
       "organizer": "",
-      "description": "A hackathon centered on building innovative artificial intelligence solutions.",
-      "categories": [
-        "AI/ML",
-        "Emerging Tech"
-      ],
-      "cost": "Cost not listed",
-      "is_free": null,
-      "student_only": false,
-      "source_url": "https://allevents.in/karachi/technology",
-      "source_name": "allevents.in",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
-      "first_seen": "2026-11-07T08:53:21.344000+00:00",
-      "last_checked": "2026-11-11T09:32:11.501930+00:00",
-      "sources": [
-        "https://allevents.in/karachi/technology"
-      ],
-      "extraction": "llm"
-    },
-    {
-      "id": "b673c1bb29d37aaa",
-      "title": "AI Mustaqbil Hackathon",
-      "start": "2027-01-01T11:00:00+05:00",
-      "end": null,
-      "time_known": true,
-      "venue": "Dastgir Colony, Sindh, Pakistan, Karachi",
-      "format": "in-person",
-      "organizer": "",
-      "description": "An artificial intelligence hackathon bringing developers together to build innovative solutions.",
+      "description": "A hackathon event focused on building artificial intelligence solutions.",
       "categories": [
         "AI/ML",
         "Emerging Tech"
@@ -795,10 +883,10 @@
       "source_name": "allevents.in",
       "registration_url": "",
       "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
+      "confidence": 55,
       "first_seen": "2026-11-07T08:53:21.344000+00:00",
-      "last_checked": "2026-11-07T08:53:21.344000+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
       "sources": [
         "https://allevents.in/karachi/artificial-intelligence"
       ],
@@ -828,7 +916,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-28T10:35:04.760013+00:00",
-      "last_checked": "2026-12-01T19:29:27.966254+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
       "sources": [
         "https://dev.events/conferences/sycora-ai-hackathon-i-spnx2y"
       ],
@@ -858,7 +946,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-23T10:53:07.076192+00:00",
-      "last_checked": "2026-12-01T19:29:27.966254+00:00",
+      "last_checked": "2026-12-03T00:39:22.981348+00:00",
       "sources": [
         "https://dev.events/conferences/teens-in-ai-global-ai-techathon-2027-shape-what-s-next-vaczvswe"
       ],
