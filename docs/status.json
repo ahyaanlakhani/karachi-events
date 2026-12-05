@@ -1,7 +1,7 @@
 {
   "state": "partial",
-  "last_attempt": "2026-12-04T03:17:48.724988+00:00",
-  "last_success": "2026-12-04T03:17:48.724988+00:00",
+  "last_attempt": "2026-12-05T10:52:30.280579+00:00",
+  "last_success": "2026-12-05T10:52:30.280579+00:00",
   "message": "36 upcoming events",
   "warnings": [
     "Eventbrite: discovery page unavailable",
@@ -14,10 +14,9 @@
     "Page budget reached; some sources await the next run",
     "Some events retained from earlier checks",
     "hack-scout-delta.vercel.app: event page unavailable",
-    "instagram.com: event page unavailable",
-    "internationalconferencealerts.com: event page unavailable"
+    "instagram.com: event page unavailable"
   ],
-  "pages_checked": 50,
+  "pages_checked": 48,
   "llm_calls": 19,
-  "search_credits_reserved": 24
+  "search_credits_reserved": 32
 }
