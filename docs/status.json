@@ -1,23 +1,20 @@
 {
   "state": "partial",
-  "last_attempt": "2026-12-10T16:57:04.985873+00:00",
-  "last_success": "2026-12-10T16:57:04.985873+00:00",
-  "message": "31 upcoming events",
+  "last_attempt": "2026-12-11T18:19:57.478978+00:00",
+  "last_success": "2026-12-11T18:19:57.478978+00:00",
+  "message": "30 upcoming events",
   "warnings": [
     "Eventbrite: discovery page unavailable",
     "Eventbrite: event page unavailable",
-    "Facebook: event page unavailable",
-    "Free web search unavailable",
     "Gemini extraction unavailable (HTTP 503)",
     "Gemini extraction unavailable (network error)",
     "Gemini model gemini-2.5-flash unavailable; used gemini-3.8-flash",
-    "Luma: event page unavailable",
     "Page budget reached; some sources await the next run",
     "Some events retained from earlier checks",
     "instagram.com: event page unavailable",
     "internationalconferencealerts.com: event page unavailable"
   ],
-  "pages_checked": 49,
-  "llm_calls": 19,
-  "search_credits_reserved": 72
+  "pages_checked": 53,
+  "llm_calls": 18,
+  "search_credits_reserved": 80
 }
