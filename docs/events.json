@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-13T16:08:43.302699+00:00",
+  "generated_at": "2026-12-14T17:38:04.264967+00:00",
   "timezone": "Asia/Karachi",
   "events": [
     {
@@ -35,35 +35,6 @@
       "extraction": "jsonld"
     },
     {
-      "id": "8bf76d65c5ac4353",
-      "title": "Agile Intelligence: Hands-On AI Bootcamp",
-      "start": "2026-12-13T19:00:00+05:00",
-      "end": "2026-12-13T23:00:00+05:00",
-      "time_known": true,
-      "venue": "Online",
-      "format": "online",
-      "organizer": "International Business Consultants LLC",
-      "description": "Learn the fundamentals and advanced concepts of AI",
-      "categories": [
-        "AI/ML"
-      ],
-      "cost": "USD 450.0",
-      "is_free": false,
-      "student_only": false,
-      "source_url": "https://www.eventbrite.com/e/agile-intelligence-hands-on-ai-bootcamp-registration-1992487107575",
-      "source_name": "Eventbrite",
-      "registration_url": "https://www.eventbrite.com/e/agile-intelligence-hands-on-ai-bootcamp-registration-1992487107575",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
-      "confidence": 90,
-      "first_seen": "2026-12-13T16:08:43.302699+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
-      "sources": [
-        "https://www.eventbrite.com/e/agile-intelligence-hands-on-ai-bootcamp-registration-1992487107575"
-      ],
-      "extraction": "jsonld"
-    },
-    {
       "id": "b3a3d92881dd04cf",
       "title": "AI in Marketing, HR, and Supply Chain Management",
       "start": "2026-12-14T00:00:00+05:00",
@@ -93,34 +64,34 @@
       "extraction": "llm"
     },
     {
-      "id": "6f8ded96b6243227",
-      "title": "APEX Online Hackathon 2026",
-      "start": "2026-12-14T05:00:00+05:00",
-      "end": "2026-12-14T05:00:00+05:00",
-      "time_known": true,
-      "venue": "Online",
-      "format": "online",
-      "organizer": "",
-      "description": "Artificial Intelligence (AI) hackathon Online",
+      "id": "11931d304e5a9b2d",
+      "title": "AI-Driven Productivity, Data Storytelling & Strategic Planning for 2027",
+      "start": "2026-12-15T00:00:00+05:00",
+      "end": "2026-12-15T23:59:59+05:00",
+      "time_known": false,
+      "venue": "Avari Towers, Karachi",
+      "format": "in-person",
+      "organizer": "Pakistan Industrial Technical Assistance Centre (PITAC), Regional Centre Karachi",
+      "description": "A professional training programme on leveraging AI, transforming data into actionable insights, and developing smarter business strategies.",
       "categories": [
         "AI/ML",
         "Emerging Tech"
       ],
       "cost": "Cost not listed",
-      "is_free": null,
+      "is_free": false,
       "student_only": false,
-      "source_url": "https://dev.events/conferences/apex-online-hackathon-2026-durj-yzz",
-      "source_name": "dev.events",
-      "registration_url": "https://dev.events/conferences/apex-online-hackathon-2026-durj-yzz",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
-      "confidence": 90,
-      "first_seen": "2026-11-23T10:53:07.076192+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "source_url": "https://www.linkedin.com/posts/pitacregionalofficekarachi_pitac-artificialintelligence-datastorytelling-activity-7530587647749087232-3xX7",
+      "source_name": "LinkedIn",
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "The event page could not be rechecked. Details may come from search results or an earlier page; confirm them with the organizer.",
+      "confidence": 25,
+      "first_seen": "2026-12-14T17:38:04.264967+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
-        "https://dev.events/conferences/apex-online-hackathon-2026-durj-yzz"
+        "https://www.linkedin.com/posts/pitacregionalofficekarachi_pitac-artificialintelligence-datastorytelling-activity-7530587647749087232-3xX7"
       ],
-      "extraction": "jsonld"
+      "extraction": "llm"
     },
     {
       "id": "5ad7d94c4727cf83",
@@ -145,7 +116,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-12T16:58:52.431597+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
         "https://createwith.com/event/free-generative-ai-webinar-enterprise-context-layer-dec-2026"
       ],
@@ -174,9 +145,8 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-28T10:35:04.760013+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
-        "https://www.meetup.com/de-DE/karachi-startup-idea-to-ipo/events/317437851",
         "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317437851"
       ],
       "extraction": "jsonld"
@@ -204,7 +174,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-13T16:08:43.302699+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
         "https://www.eventbrite.com/e/ai-2030-global-fellows-program-information-session-virtual-tickets-2006007454296"
       ],
@@ -233,7 +203,7 @@
       "verification_reason": "The event page could not be rechecked. Details may come from search results or an earlier page; confirm them with the organizer.",
       "confidence": 25,
       "first_seen": "2026-12-12T16:58:52.431597+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
         "https://www.linkedin.com/posts/imranbatada_aileadership-aistrategy-digitaltransformation-activity-7533412583618367488-DzWs"
       ],
@@ -262,9 +232,8 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-09T15:01:11.680776+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
-        "https://www.meetup.com/de-DE/karachi-startup-idea-to-ipo/events/317007248",
         "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317007248"
       ],
       "extraction": "jsonld"
@@ -293,7 +262,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-12-10T16:57:04.985873+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
         "https://www.meetup.com/aws-sbg-at-institute-of-business-management-karachi-campus/events/317762842"
       ],
@@ -323,7 +292,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-12-10T16:57:04.985873+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
         "https://www.meetup.com/aws-sbg-at-university-of-karachi/events/317735614"
       ],
@@ -352,9 +321,8 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-01T19:29:27.966254+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
-        "https://www.meetup.com/de-DE/karachi-startup-idea-to-ipo/events/317640499",
         "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317640499"
       ],
       "extraction": "jsonld"
@@ -365,7 +333,7 @@
       "start": "2026-12-18T16:15:00+05:00",
       "end": "2026-12-18T18:15:00+05:00",
       "time_known": true,
-      "venue": "Shaheed Zulfikar Ali Bhutto Institute of Science and Technology University, 99 3rd Ave, Block 5 Clifton, Karachi, 75600, Pakistan, Karachi, Karachi, pk",
+      "venue": "SZABIST 100 Building, R2CH+5XP, 99 3rd Ave, Block 5 Clifton, Karachi, 75600, Pakistan, Karachi, Karachi, pk",
       "format": "in-person",
       "organizer": "AWS SBG at ZA Bhutto Inst of Sci and Tech Univ - Karachi",
       "description": "Ready to go from \"*What is the Cloud?*\" to \"*I built something on it*\"? Join the AWS **Student Builder Group at SZABIST Karachi** for a beginner-friendly,",
@@ -383,7 +351,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-12-10T16:57:04.985873+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
         "https://www.meetup.com/aws-sbg-at-za-bhutto-inst-of-sci-and-tech-univ-karachi/events/317745634"
       ],
@@ -395,7 +363,7 @@
       "start": "2026-12-19T10:30:00+05:00",
       "end": "2026-12-19T17:00:00+05:00",
       "time_known": true,
-      "venue": "Salim Habib University, NC-24, Deh Dih, Salim Habib Road, Korangi Creek, Karachi, 74900, Pakistan, Karachi, Karachi, pk",
+      "venue": "Mohammad Ali Jinnah University, MAJU Road, Main Shahrah-e-Faisal, 22-E, Shahrah-e-Faisal Block 6 P.E.C.H.S., Karachi, 75400, Pakistan, Karachi, Karachi, pk",
       "format": "in-person",
       "organizer": "AWS UG Karachi",
       "description": "​**AWS Community Day Karachi** is the largest community-led AWS event in the city, bringing together cloud enthusiasts, developers, IT professionals, and i",
@@ -413,7 +381,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-27T10:58:31.117594+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
         "https://www.meetup.com/aws-ug-karachi/events/317063802"
       ],
@@ -442,7 +410,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-13T16:08:43.302699+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
         "https://www.eventbrite.com/e/agile-intelligence-hands-on-ai-bootcamp-registration-1992487466649"
       ],
@@ -472,7 +440,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-12-05T10:52:30.280579+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
         "https://luma.com/oce9sxcp"
       ],
@@ -501,7 +469,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-04T03:17:48.724988+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
         "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317643600"
       ],
@@ -511,7 +479,7 @@
       "id": "4c37b9f9b66c3d40",
       "title": "Pilot at Iqra north✓",
       "start": "2026-12-22T12:00:00+05:00",
-      "end": null,
+      "end": "2026-12-22T15:00:00+05:00",
       "time_known": true,
       "venue": "seminar hall, iqra univeristy north campus, karachi, karachi, PK",
       "format": "in-person",
@@ -531,7 +499,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-12-13T16:08:43.302699+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
         "https://www.meetup.com/aws-sbg-at-iqra-university-north-campus/events/317807253"
       ],
@@ -622,7 +590,7 @@
       "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
       "confidence": 55,
       "first_seen": "2026-10-18T07:17:04.362179+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
         "https://www.pim.com.pk/product/agentic-ai-karachi"
       ],
@@ -651,7 +619,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-10T16:57:04.985873+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
         "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317699270"
       ],
@@ -711,7 +679,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-07T08:53:21.344000+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
         "https://aiseason.tech/"
       ],
@@ -773,7 +741,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-27T10:58:31.117594+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
         "https://allevents.in/karachi/ai-mustaqbil-hackathon/200030962024350"
       ],
@@ -863,7 +831,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-28T10:35:04.760013+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
         "https://dev.events/conferences/sycora-ai-hackathon-i-spnx2y"
       ],
@@ -893,7 +861,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-23T10:53:07.076192+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
         "https://dev.events/conferences/teens-in-ai-global-ai-techathon-2027-shape-what-s-next-vaczvswe"
       ],
@@ -924,7 +892,7 @@
       "verification_reason": "The event page could not be rechecked. Details may come from search results or an earlier page; confirm them with the organizer.",
       "confidence": 25,
       "first_seen": "2026-12-11T18:19:57.478978+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
         "https://www.instagram.com/p/Dgb0oOPNjRE"
       ],
@@ -954,7 +922,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-13T16:08:43.302699+00:00",
-      "last_checked": "2026-12-13T16:08:43.302699+00:00",
+      "last_checked": "2026-12-14T17:38:04.264967+00:00",
       "sources": [
         "https://www.eventbrite.com/e/ai-solutions-for-climate-change-challenges-2026-2027-grades-8-12-tickets-2003606348524"
       ],
@@ -1008,10 +976,10 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/finding-hidden-patterns-in-data-tickets-2001190106479",
       "source_name": "Eventbrite",
-      "registration_url": "https://www.eventbrite.com/e/finding-hidden-patterns-in-data-tickets-2001190106479",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-12-13T16:08:43.302699+00:00",
       "last_checked": "2026-12-13T16:08:43.302699+00:00",
       "sources": [
@@ -1037,10 +1005,10 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/problem-solving-predictive-ai-supervised-machine-learning-in-statistics-tickets-2001224261638",
       "source_name": "Eventbrite",
-      "registration_url": "https://www.eventbrite.com/e/problem-solving-predictive-ai-supervised-machine-learning-in-statistics-tickets-2001224261638",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-12-13T16:08:43.302699+00:00",
       "last_checked": "2026-12-13T16:08:43.302699+00:00",
       "sources": [
