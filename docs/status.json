@@ -1,26 +1,22 @@
 {
   "state": "partial",
-  "last_attempt": "2026-12-16T13:33:09.405588+00:00",
-  "last_success": "2026-12-16T13:33:09.405588+00:00",
-  "message": "31 upcoming events",
+  "last_attempt": "2026-12-17T08:33:34.087079+00:00",
+  "last_success": "2026-12-17T08:33:34.087079+00:00",
+  "message": "29 upcoming events",
   "warnings": [
     "Eventbrite: discovery page unavailable",
-    "Extraction request budget reached",
+    "Eventbrite: event page unavailable",
     "Facebook: event page unavailable",
     "Gemini extraction unavailable (HTTP 503)",
     "Gemini extraction unavailable (network error)",
     "Gemini model gemini-2.5-flash unavailable; used gemini-3.8-flash",
-    "Gemini rate limit reached",
     "LinkedIn: event page unavailable",
-    "Luma: event page unavailable",
     "Page budget reached; some sources await the next run",
     "Some events retained from earlier checks",
-    "coderscup26.com: event page unavailable",
-    "devday26.com: event page unavailable",
     "instagram.com: event page unavailable",
     "internationalconferencealerts.com: event page unavailable"
   ],
-  "pages_checked": 41,
-  "llm_calls": 30,
-  "search_credits_reserved": 120
+  "pages_checked": 45,
+  "llm_calls": 15,
+  "search_credits_reserved": 128
 }
