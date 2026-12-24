@@ -1,40 +1,9 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-23T08:52:53.937981+00:00",
+  "generated_at": "2026-12-24T08:57:48.906565+00:00",
   "timezone": "Asia/Karachi",
   "events": [
-    {
-      "id": "d6c252e7d4bc074a",
-      "title": "AI Workshop",
-      "start": "2026-12-23T00:00:00+05:00",
-      "end": "2026-12-24T00:00:00+05:00",
-      "time_known": false,
-      "venue": "NED University of Engineering & Technology, Karachi",
-      "format": "in-person",
-      "organizer": "",
-      "description": "An exclusive hands-on learning AI workshop held at NED University.",
-      "categories": [
-        "AI/ML",
-        "Emerging Tech",
-        "Students"
-      ],
-      "cost": "Cost not listed",
-      "is_free": null,
-      "student_only": false,
-      "source_url": "https://www.linkedin.com/posts/mmubashirkhan_highly-recommended-for-all-cs-students-activity-7535623816354537474-kRyU",
-      "source_name": "LinkedIn",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
-      "first_seen": "2026-12-18T08:25:33.769605+00:00",
-      "last_checked": "2026-12-18T08:25:33.769605+00:00",
-      "sources": [
-        "https://www.linkedin.com/posts/mmubashirkhan_highly-recommended-for-all-cs-students-activity-7535623816354537474-kRyU"
-      ],
-      "extraction": "llm"
-    },
     {
       "id": "319dbe7498ba9306",
       "title": "AIDataTech Connect: Global Virtual Networking Event for AI, Data & Tech Pros",
@@ -59,7 +28,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-18T08:25:33.769605+00:00",
-      "last_checked": "2026-12-23T08:52:53.937981+00:00",
+      "last_checked": "2026-12-24T08:57:48.906565+00:00",
       "sources": [
         "https://www.meetup.com/aibharath-maa/events/317314916"
       ],
@@ -89,7 +58,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-18T08:25:33.769605+00:00",
-      "last_checked": "2026-12-23T08:52:53.937981+00:00",
+      "last_checked": "2026-12-24T08:57:48.906565+00:00",
       "sources": [
         "https://www.meetup.com/microsoft-365ug/events/317832062"
       ],
@@ -119,7 +88,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-12-21T09:05:11.190197+00:00",
-      "last_checked": "2026-12-23T08:52:53.937981+00:00",
+      "last_checked": "2026-12-24T08:57:48.906565+00:00",
       "sources": [
         "https://luma.com/oce9sxcp"
       ],
@@ -136,7 +105,8 @@
       "organizer": "n8n Community Events, n8n, Hitanshu Sahu",
       "description": "Building on the foundational concepts of UI exploration and installation from Phase 1, this session focuses on building practical workflows and integrating advanced AI. We will build a live automation sequence and demonstrate how to configure n8n to work alongside modern AI coding assistants. You will learn how to expose your n8n instance to extern",
       "categories": [
-        "AI/ML"
+        "AI/ML",
+        "Emerging Tech"
       ],
       "cost": "Free",
       "is_free": true,
@@ -148,7 +118,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-23T08:52:53.937981+00:00",
-      "last_checked": "2026-12-23T08:52:53.937981+00:00",
+      "last_checked": "2026-12-24T08:57:48.906565+00:00",
       "sources": [
         "https://luma.com/n8n-t48m"
       ],
@@ -177,7 +147,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-23T08:52:53.937981+00:00",
-      "last_checked": "2026-12-23T08:52:53.937981+00:00",
+      "last_checked": "2026-12-24T08:57:48.906565+00:00",
       "sources": [
         "https://luma.com/n8n-n5sg"
       ],
@@ -237,7 +207,7 @@
       "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
       "confidence": 55,
       "first_seen": "2026-10-18T07:17:04.362179+00:00",
-      "last_checked": "2026-12-23T08:52:53.937981+00:00",
+      "last_checked": "2026-12-24T08:57:48.906565+00:00",
       "sources": [
         "https://www.pim.com.pk/product/agentic-ai-karachi"
       ],
@@ -267,7 +237,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-12-18T08:25:33.769605+00:00",
-      "last_checked": "2026-12-23T08:52:53.937981+00:00",
+      "last_checked": "2026-12-24T08:57:48.906565+00:00",
       "sources": [
         "https://www.meetup.com/aws-sbg-at-iqra-university-north-campus/events/317807253"
       ],
@@ -296,7 +266,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-10T16:57:04.985873+00:00",
-      "last_checked": "2026-12-23T08:52:53.937981+00:00",
+      "last_checked": "2026-12-24T08:57:48.906565+00:00",
       "sources": [
         "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317699270"
       ],
@@ -330,37 +300,6 @@
         "https://allevents.in/karachi/technology"
       ],
       "extraction": "llm"
-    },
-    {
-      "id": "4a445d310d9be893",
-      "title": "AI Season — AI Agents Bootcamp (Cohort 02)",
-      "start": "2027-01-01T00:00:00+05:00",
-      "end": "2027-02-12T00:00:00+05:00",
-      "time_known": false,
-      "venue": "Online",
-      "format": "online",
-      "organizer": "",
-      "description": "Live online AI Agents bootcamp taught in Urdu and English, open to students in Pakistan, India and worldwide. 12 sessions over 6 weeks covering LangChain, LangGraph, RAG, tool calling, MCP, guardrails, and production deployment. Starts 1st January 2027. Open — enrolling now for Cohort 02, which starts 1st January 2027.",
-      "categories": [
-        "AI/ML",
-        "Agents",
-        "Students"
-      ],
-      "cost": "PKR 3000",
-      "is_free": false,
-      "student_only": false,
-      "source_url": "https://aiseason.tech/",
-      "source_name": "aiseason.tech",
-      "registration_url": "https://aiseason.tech/",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
-      "confidence": 90,
-      "first_seen": "2026-11-07T08:53:21.344000+00:00",
-      "last_checked": "2026-12-23T08:52:53.937981+00:00",
-      "sources": [
-        "https://aiseason.tech/"
-      ],
-      "extraction": "jsonld"
     },
     {
       "id": "15c1169d2656da80",
@@ -418,7 +357,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-27T10:58:31.117594+00:00",
-      "last_checked": "2026-12-23T08:52:53.937981+00:00",
+      "last_checked": "2026-12-24T08:57:48.906565+00:00",
       "sources": [
         "https://allevents.in/karachi/ai-mustaqbil-hackathon/200030962024350"
       ],
@@ -485,6 +424,37 @@
       "extraction": "llm"
     },
     {
+      "id": "4a445d310d9be893",
+      "title": "AI Season — AI Agents Bootcamp (Cohort 02)",
+      "start": "2027-01-01T20:00:00+05:00",
+      "end": "2027-02-12T00:00:00+05:00",
+      "time_known": true,
+      "venue": "Online",
+      "format": "online",
+      "organizer": "",
+      "description": "Live online AI Agents bootcamp taught in Urdu and English, open to students in Pakistan, India and worldwide. 12 sessions over 6 weeks covering LangChain, LangGraph, RAG, tool calling, MCP, guardrails, and production deployment. Starts 1st January 2027. Open — enrolling now for Cohort 02, which starts 1st January 2027.",
+      "categories": [
+        "AI/ML",
+        "Agents",
+        "Students"
+      ],
+      "cost": "PKR 3000",
+      "is_free": false,
+      "student_only": false,
+      "source_url": "https://aiseason.tech/",
+      "source_name": "aiseason.tech",
+      "registration_url": "https://aiseason.tech/",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
+      "confidence": 90,
+      "first_seen": "2026-11-07T08:53:21.344000+00:00",
+      "last_checked": "2026-12-24T08:57:48.906565+00:00",
+      "sources": [
+        "https://aiseason.tech/"
+      ],
+      "extraction": "jsonld"
+    },
+    {
       "id": "7e0ada6aa830eeab",
       "title": "Durable Execution for Any Agent on Microsoft Foundry",
       "start": "2027-01-07T00:00:00+05:00",
@@ -507,7 +477,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-18T08:25:33.769605+00:00",
-      "last_checked": "2026-12-23T08:52:53.937981+00:00",
+      "last_checked": "2026-12-24T08:57:48.906565+00:00",
       "sources": [
         "https://www.meetup.com/microsoft-reactor-new-york/events/317210899"
       ],
@@ -536,7 +506,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-17T08:33:34.087079+00:00",
-      "last_checked": "2026-12-23T08:52:53.937981+00:00",
+      "last_checked": "2026-12-24T08:57:48.906565+00:00",
       "sources": [
         "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317858297"
       ],
@@ -565,7 +535,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-18T08:25:33.769605+00:00",
-      "last_checked": "2026-12-23T08:52:53.937981+00:00",
+      "last_checked": "2026-12-24T08:57:48.906565+00:00",
       "sources": [
         "https://www.meetup.com/microsoft-reactor-new-york/events/317458699"
       ],
@@ -595,7 +565,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-28T10:35:04.760013+00:00",
-      "last_checked": "2026-12-23T08:52:53.937981+00:00",
+      "last_checked": "2026-12-24T08:57:48.906565+00:00",
       "sources": [
         "https://dev.events/conferences/sycora-ai-hackathon-i-spnx2y"
       ],
@@ -625,7 +595,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-23T10:53:07.076192+00:00",
-      "last_checked": "2026-12-23T08:52:53.937981+00:00",
+      "last_checked": "2026-12-24T08:57:48.906565+00:00",
       "sources": [
         "https://dev.events/conferences/teens-in-ai-global-ai-techathon-2027-shape-what-s-next-vaczvswe"
       ],
@@ -686,7 +656,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-13T16:08:43.302699+00:00",
-      "last_checked": "2026-12-23T08:52:53.937981+00:00",
+      "last_checked": "2026-12-24T08:57:48.906565+00:00",
       "sources": [
         "https://www.eventbrite.com/e/ai-solutions-for-climate-change-challenges-2026-2027-grades-8-12-tickets-2003606348524"
       ],
@@ -745,7 +715,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-13T16:08:43.302699+00:00",
-      "last_checked": "2026-12-23T08:52:53.937981+00:00",
+      "last_checked": "2026-12-24T08:57:48.906565+00:00",
       "sources": [
         "https://www.eventbrite.com/e/finding-hidden-patterns-in-data-tickets-2001190106479"
       ],
@@ -774,7 +744,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-13T16:08:43.302699+00:00",
-      "last_checked": "2026-12-23T08:52:53.937981+00:00",
+      "last_checked": "2026-12-24T08:57:48.906565+00:00",
       "sources": [
         "https://www.eventbrite.com/e/problem-solving-predictive-ai-supervised-machine-learning-in-statistics-tickets-2001224261638"
       ],
