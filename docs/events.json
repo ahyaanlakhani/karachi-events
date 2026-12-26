@@ -1,39 +1,9 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-25T09:08:41.005442+00:00",
+  "generated_at": "2026-12-26T08:45:52.429796+00:00",
   "timezone": "Asia/Karachi",
   "events": [
-    {
-      "id": "296b213bc2b8adb1",
-      "title": "Hack Day Karachi X HF AI FORCE",
-      "start": "2026-12-26T11:00:00+05:00",
-      "end": "2026-12-26T16:00:00+05:00",
-      "time_known": true,
-      "venue": "HAMMAD FOUNDATION SKILL VALLEY, HAMMAD FOUNDATION SKILL VALLEY, Karachi, Sindh, PK",
-      "format": "in-person",
-      "organizer": "Muhib Anwar, Muhib Anwar",
-      "description": "Hack Days Karachi 2026 🚀 Got an idea? Let’s build it. 💻🔥 🧑‍💻 Build: Turn your ideas into real projects. 🤝 Collaborate: Team up with fellow techies. 🧠 Learn: Explore new tech and AI. ⚡ Create: Solve problems and think outside the box. 🌐 Connect: Meet Karachi’s tech community. 📅 Date: Saturday, December 06,2026 ⏰ Time: 11 AM – 4 PM PKT 📍 Venue: HFSV,",
-      "categories": [
-        "AI/ML",
-        "Emerging Tech"
-      ],
-      "cost": "Free",
-      "is_free": true,
-      "student_only": false,
-      "source_url": "https://luma.com/oce9sxcp",
-      "source_name": "Luma",
-      "registration_url": "https://luma.com/oce9sxcp",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-12-21T09:05:11.190197+00:00",
-      "last_checked": "2026-12-25T09:08:41.005442+00:00",
-      "sources": [
-        "https://luma.com/oce9sxcp"
-      ],
-      "extraction": "jsonld"
-    },
     {
       "id": "b8d965ef2515a2fb",
       "title": "[Kanpur] n8n community meetup (online) · AI workflow automation - Phase 2",
@@ -58,7 +28,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-23T08:52:53.937981+00:00",
-      "last_checked": "2026-12-25T09:08:41.005442+00:00",
+      "last_checked": "2026-12-26T08:45:52.429796+00:00",
       "sources": [
         "https://luma.com/n8n-t48m"
       ],
@@ -87,7 +57,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-23T08:52:53.937981+00:00",
-      "last_checked": "2026-12-25T09:08:41.005442+00:00",
+      "last_checked": "2026-12-26T08:45:52.429796+00:00",
       "sources": [
         "https://luma.com/n8n-n5sg"
       ],
@@ -147,7 +117,7 @@
       "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
       "confidence": 55,
       "first_seen": "2026-10-18T07:17:04.362179+00:00",
-      "last_checked": "2026-12-25T09:08:41.005442+00:00",
+      "last_checked": "2026-12-26T08:45:52.429796+00:00",
       "sources": [
         "https://www.pim.com.pk/product/agentic-ai-karachi"
       ],
@@ -177,7 +147,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-12-18T08:25:33.769605+00:00",
-      "last_checked": "2026-12-25T09:08:41.005442+00:00",
+      "last_checked": "2026-12-26T08:45:52.429796+00:00",
       "sources": [
         "https://www.meetup.com/aws-sbg-at-iqra-university-north-campus/events/317807253"
       ],
@@ -206,7 +176,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-10T16:57:04.985873+00:00",
-      "last_checked": "2026-12-25T09:08:41.005442+00:00",
+      "last_checked": "2026-12-26T08:45:52.429796+00:00",
       "sources": [
         "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317699270"
       ],
@@ -250,25 +220,25 @@
       "venue": "NASTP, Karachi",
       "format": "in-person",
       "organizer": "STREAMS Academy International and E-Services and Technologies",
-      "description": "An AI hackathon featuring tracks across AI innovation, healthcare, education, sustainability, and public services.",
+      "description": "An AI hackathon featuring tracks in Open AI Innovation, healthcare, education, sustainability, and public services.",
       "categories": [
         "AI/ML",
         "Sustainability",
         "Emerging Tech"
       ],
-      "cost": "PKR 3,000 per individual or team",
+      "cost": "Rs 3,000 per individual or team",
       "is_free": false,
       "student_only": false,
-      "source_url": "https://www.instagram.com/p/DfRKvSkCJPL",
+      "source_url": "https://www.instagram.com/p/DfRLPeagh--",
       "source_name": "instagram.com",
       "registration_url": "",
       "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "verification_reason": "The event page could not be rechecked. Details may come from search results or an earlier page; confirm them with the organizer.",
       "confidence": 25,
       "first_seen": "2026-12-11T18:19:57.478978+00:00",
-      "last_checked": "2026-12-22T09:06:11.769224+00:00",
+      "last_checked": "2026-12-26T08:45:52.429796+00:00",
       "sources": [
-        "https://www.instagram.com/p/DfRKvSkCJPL"
+        "https://www.instagram.com/p/DfRLPeagh--"
       ],
       "extraction": "llm"
     },
@@ -297,7 +267,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-27T10:58:31.117594+00:00",
-      "last_checked": "2026-12-25T09:08:41.005442+00:00",
+      "last_checked": "2026-12-26T08:45:52.429796+00:00",
       "sources": [
         "https://allevents.in/karachi/ai-mustaqbil-hackathon/200030962024350"
       ],
@@ -388,7 +358,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-07T08:53:21.344000+00:00",
-      "last_checked": "2026-12-25T09:08:41.005442+00:00",
+      "last_checked": "2026-12-26T08:45:52.429796+00:00",
       "sources": [
         "https://aiseason.tech/"
       ],
@@ -417,7 +387,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-18T08:25:33.769605+00:00",
-      "last_checked": "2026-12-25T09:08:41.005442+00:00",
+      "last_checked": "2026-12-26T08:45:52.429796+00:00",
       "sources": [
         "https://www.meetup.com/microsoft-reactor-new-york/events/317210899"
       ],
@@ -446,7 +416,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-17T08:33:34.087079+00:00",
-      "last_checked": "2026-12-25T09:08:41.005442+00:00",
+      "last_checked": "2026-12-26T08:45:52.429796+00:00",
       "sources": [
         "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317858297"
       ],
@@ -475,7 +445,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-18T08:25:33.769605+00:00",
-      "last_checked": "2026-12-25T09:08:41.005442+00:00",
+      "last_checked": "2026-12-26T08:45:52.429796+00:00",
       "sources": [
         "https://www.meetup.com/microsoft-reactor-new-york/events/317458699"
       ],
@@ -505,9 +475,39 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-28T10:35:04.760013+00:00",
-      "last_checked": "2026-12-25T09:08:41.005442+00:00",
+      "last_checked": "2026-12-26T08:45:52.429796+00:00",
       "sources": [
         "https://dev.events/conferences/sycora-ai-hackathon-i-spnx2y"
+      ],
+      "extraction": "jsonld"
+    },
+    {
+      "id": "36cb194b7f6ee70e",
+      "title": "Hack Day Karachi X HF AI FORCE",
+      "start": "2027-01-16T11:00:00+05:00",
+      "end": "2027-01-16T16:00:00+05:00",
+      "time_known": true,
+      "venue": "HAMMAD FOUNDATION SKILL VALLEY, HAMMAD FOUNDATION SKILL VALLEY, Karachi, Sindh, PK",
+      "format": "in-person",
+      "organizer": "Muhib Anwar, Muhib Anwar",
+      "description": "Hack Days Karachi 2026 🚀 Got an idea? Let’s build it. 💻🔥 🧑‍💻 Build: Turn your ideas into real projects. 🤝 Collaborate: Team up with fellow techies. 🧠 Learn: Explore new tech and AI. ⚡ Create: Solve problems and think outside the box. 🌐 Connect: Meet Karachi’s tech community. 📅 Date: Saturday, December 06,2026 ⏰ Time: 11 AM – 4 PM PKT 📍 Venue: HFSV,",
+      "categories": [
+        "AI/ML",
+        "Emerging Tech"
+      ],
+      "cost": "Free",
+      "is_free": true,
+      "student_only": false,
+      "source_url": "https://luma.com/oce9sxcp",
+      "source_name": "Luma",
+      "registration_url": "https://luma.com/oce9sxcp",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
+      "first_seen": "2026-12-26T08:45:52.429796+00:00",
+      "last_checked": "2026-12-26T08:45:52.429796+00:00",
+      "sources": [
+        "https://luma.com/oce9sxcp"
       ],
       "extraction": "jsonld"
     },
@@ -535,7 +535,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-23T10:53:07.076192+00:00",
-      "last_checked": "2026-12-25T09:08:41.005442+00:00",
+      "last_checked": "2026-12-26T08:45:52.429796+00:00",
       "sources": [
         "https://dev.events/conferences/teens-in-ai-global-ai-techathon-2027-shape-what-s-next-vaczvswe"
       ],
@@ -596,7 +596,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-13T16:08:43.302699+00:00",
-      "last_checked": "2026-12-25T09:08:41.005442+00:00",
+      "last_checked": "2026-12-26T08:45:52.429796+00:00",
       "sources": [
         "https://www.eventbrite.com/e/ai-solutions-for-climate-change-challenges-2026-2027-grades-8-12-tickets-2003606348524"
       ],
@@ -655,7 +655,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-13T16:08:43.302699+00:00",
-      "last_checked": "2026-12-25T09:08:41.005442+00:00",
+      "last_checked": "2026-12-26T08:45:52.429796+00:00",
       "sources": [
         "https://www.eventbrite.com/e/finding-hidden-patterns-in-data-tickets-2001190106479"
       ],
@@ -684,9 +684,39 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-13T16:08:43.302699+00:00",
-      "last_checked": "2026-12-25T09:08:41.005442+00:00",
+      "last_checked": "2026-12-26T08:45:52.429796+00:00",
       "sources": [
         "https://www.eventbrite.com/e/problem-solving-predictive-ai-supervised-machine-learning-in-statistics-tickets-2001224261638"
+      ],
+      "extraction": "jsonld"
+    },
+    {
+      "id": "f2352cc6f969cd43",
+      "title": "Agentic AI Conference",
+      "start": "2027-03-30T21:00:00+05:00",
+      "end": "2027-04-01T03:00:00+05:00",
+      "time_known": true,
+      "venue": "Online",
+      "format": "online",
+      "organizer": "Data Science Dojo Karachi",
+      "description": "The Agentic AI Conference returns this March. Across two days, AI practitioners, researchers and industry leaders will share how they build, deploy, secure",
+      "categories": [
+        "AI/ML",
+        "Agents"
+      ],
+      "cost": "Cost not listed",
+      "is_free": null,
+      "student_only": false,
+      "source_url": "https://www.meetup.com/data-science-dojo-karachi/events/317846197",
+      "source_name": "Meetup",
+      "registration_url": "https://www.meetup.com/data-science-dojo-karachi/events/317846197/",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
+      "confidence": 90,
+      "first_seen": "2026-12-26T08:45:52.429796+00:00",
+      "last_checked": "2026-12-26T08:45:52.429796+00:00",
+      "sources": [
+        "https://www.meetup.com/data-science-dojo-karachi/events/317846197"
       ],
       "extraction": "jsonld"
     }
