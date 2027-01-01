@@ -1,38 +1,9 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-31T09:33:17.787449+00:00",
+  "generated_at": "2027-01-01T09:53:58.603260+00:00",
   "timezone": "Asia/Karachi",
   "events": [
-    {
-      "id": "e7dc3e503b155d0c",
-      "title": "Power & Alternative Energy Asia",
-      "start": "2026-12-31T18:30:00+05:00",
-      "end": null,
-      "time_known": true,
-      "venue": "Karachi",
-      "format": "in-person",
-      "organizer": "",
-      "description": "An industry event focused on power and alternative energy technologies.",
-      "categories": [
-        "Emerging Tech"
-      ],
-      "cost": "Cost not listed",
-      "is_free": null,
-      "student_only": false,
-      "source_url": "https://allevents.in/karachi/technology",
-      "source_name": "allevents.in",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
-      "first_seen": "2026-12-03T00:39:22.981348+00:00",
-      "last_checked": "2026-12-18T08:25:33.769605+00:00",
-      "sources": [
-        "https://allevents.in/karachi/technology"
-      ],
-      "extraction": "llm"
-    },
     {
       "id": "15c1169d2656da80",
       "title": "AI Mustaqbil Hackathon",
@@ -55,7 +26,7 @@
       "source_name": "instagram.com",
       "registration_url": "",
       "verification": "unverified",
-      "verification_reason": "The event page could not be rechecked. Details may come from search results or an earlier page; confirm them with the organizer.",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
       "confidence": 25,
       "first_seen": "2026-12-11T18:19:57.478978+00:00",
       "last_checked": "2026-12-31T09:33:17.787449+00:00",
@@ -90,71 +61,11 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-27T10:58:31.117594+00:00",
-      "last_checked": "2026-12-31T09:33:17.787449+00:00",
+      "last_checked": "2027-01-01T09:53:58.603260+00:00",
       "sources": [
         "https://allevents.in/karachi/ai-mustaqbil-hackathon/200030962024350"
       ],
       "extraction": "jsonld"
-    },
-    {
-      "id": "b673c1bb29d37aaa",
-      "title": "AI Mustaqbil Hackathon",
-      "start": "2027-01-01T11:00:00+05:00",
-      "end": null,
-      "time_known": true,
-      "venue": "Dastgir Colony, Sindh, Pakistan, Karachi",
-      "format": "in-person",
-      "organizer": "",
-      "description": "A hackathon centered on artificial intelligence development and solutions.",
-      "categories": [
-        "AI/ML",
-        "Emerging Tech"
-      ],
-      "cost": "Cost not listed",
-      "is_free": null,
-      "student_only": false,
-      "source_url": "https://allevents.in/karachi/technology",
-      "source_name": "allevents.in",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
-      "first_seen": "2026-11-07T08:53:21.344000+00:00",
-      "last_checked": "2026-12-18T08:25:33.769605+00:00",
-      "sources": [
-        "https://allevents.in/karachi/technology"
-      ],
-      "extraction": "llm"
-    },
-    {
-      "id": "b673c1bb29d37aaa",
-      "title": "AI Mustaqbil Hackathon",
-      "start": "2027-01-01T11:00:00+05:00",
-      "end": null,
-      "time_known": true,
-      "venue": "Dastgir Colony, Sindh, Pakistan, Karachi",
-      "format": "in-person",
-      "organizer": "",
-      "description": "A hackathon event centered on artificial intelligence development and innovation.",
-      "categories": [
-        "AI/ML",
-        "Emerging Tech"
-      ],
-      "cost": "Cost not listed",
-      "is_free": null,
-      "student_only": false,
-      "source_url": "https://allevents.in/karachi/artificial-intelligence",
-      "source_name": "allevents.in",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
-      "first_seen": "2026-11-07T08:53:21.344000+00:00",
-      "last_checked": "2026-12-11T18:19:57.478978+00:00",
-      "sources": [
-        "https://allevents.in/karachi/artificial-intelligence"
-      ],
-      "extraction": "llm"
     },
     {
       "id": "4a445d310d9be893",
@@ -181,7 +92,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-07T08:53:21.344000+00:00",
-      "last_checked": "2026-12-31T09:33:17.787449+00:00",
+      "last_checked": "2027-01-01T09:53:58.603260+00:00",
       "sources": [
         "https://aiseason.tech/"
       ],
@@ -211,9 +122,68 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-12-28T09:55:30.298154+00:00",
-      "last_checked": "2026-12-31T09:33:17.787449+00:00",
+      "last_checked": "2027-01-01T09:53:58.603260+00:00",
       "sources": [
         "https://www.meetup.com/aws-sbg-at-iqra-university-north-campus/events/317807253"
+      ],
+      "extraction": "jsonld"
+    },
+    {
+      "id": "2d786de0b0e336c0",
+      "title": "Global Sustainability Innovation Leadership Summit",
+      "start": "2027-01-05T23:00:00+05:00",
+      "end": "2027-01-06T01:00:00+05:00",
+      "time_known": true,
+      "venue": "Online",
+      "format": "online",
+      "organizer": "Center for New Sustainable Business Initiatives (CNSBI)",
+      "description": "Join the Global Sustainability Innovation Leadership Summit online to explore cutting-edge green solutions and leadership!",
+      "categories": [
+        "Sustainability"
+      ],
+      "cost": "USD 107.48",
+      "is_free": false,
+      "student_only": false,
+      "source_url": "https://www.eventbrite.com/e/global-sustainability-innovation-leadership-summit-tickets-1988281840508",
+      "source_name": "Eventbrite",
+      "registration_url": "https://www.eventbrite.com/e/global-sustainability-innovation-leadership-summit-tickets-1988281840508",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
+      "confidence": 90,
+      "first_seen": "2027-01-01T09:53:58.603260+00:00",
+      "last_checked": "2027-01-01T09:53:58.603260+00:00",
+      "sources": [
+        "https://www.eventbrite.com/e/global-sustainability-innovation-leadership-summit-tickets-1988281840508"
+      ],
+      "extraction": "jsonld"
+    },
+    {
+      "id": "16f2099dc9285b46",
+      "title": "Become an AI Builder in 2027: Inside the ODSC AI Accelerator",
+      "start": "2027-01-06T23:00:00+05:00",
+      "end": "2027-01-07T00:00:00+05:00",
+      "time_known": true,
+      "venue": "Online Event",
+      "format": "online",
+      "organizer": "ODSC AI (Open Data Science Conference), ODSC AI",
+      "description": "Joining Link - https://streamyard.com/watch/vAmAydUjpY6K A free, live preview of the ODSC AI Accelerator: the six-week cohort that takes you from using AI to building it. The next wave of AI adoption is about more than using AI tools. It’s about building AI applications, agents, and automated workflows that solve real-world problems. But as AI codi",
+      "categories": [
+        "AI/ML",
+        "Agents"
+      ],
+      "cost": "Free",
+      "is_free": true,
+      "student_only": false,
+      "source_url": "https://luma.com/odscai-6ddo",
+      "source_name": "Luma",
+      "registration_url": "https://luma.com/odscai-6ddo",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
+      "confidence": 90,
+      "first_seen": "2027-01-01T09:53:58.603260+00:00",
+      "last_checked": "2027-01-01T09:53:58.603260+00:00",
+      "sources": [
+        "https://luma.com/odscai-6ddo"
       ],
       "extraction": "jsonld"
     },
@@ -240,9 +210,40 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-18T08:25:33.769605+00:00",
-      "last_checked": "2026-12-31T09:33:17.787449+00:00",
+      "last_checked": "2027-01-01T09:53:58.603260+00:00",
       "sources": [
         "https://www.meetup.com/microsoft-reactor-new-york/events/317210899"
+      ],
+      "extraction": "jsonld"
+    },
+    {
+      "id": "35e9e7bccf4b8310",
+      "title": "Run Self-Improving Coding Agents in Production: The Full Loop at Scale",
+      "start": "2027-01-07T00:00:00+05:00",
+      "end": "2027-01-07T01:00:00+05:00",
+      "time_known": true,
+      "venue": "Online",
+      "format": "online",
+      "organizer": "Data Science Dojo Karachi",
+      "description": "Part 6, the finale of the SambaNova coding agent series. Free live webinar with Kwasi Ankomah, Lead AI Architect at SambaNova Systems. An agent that was tu",
+      "categories": [
+        "AI/ML",
+        "Agents",
+        "Emerging Tech"
+      ],
+      "cost": "Cost not listed",
+      "is_free": null,
+      "student_only": false,
+      "source_url": "https://www.meetup.com/data-science-dojo-karachi/events/317989423",
+      "source_name": "Meetup",
+      "registration_url": "https://www.meetup.com/data-science-dojo-karachi/events/317989423/",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
+      "confidence": 90,
+      "first_seen": "2027-01-01T09:53:58.603260+00:00",
+      "last_checked": "2027-01-01T09:53:58.603260+00:00",
+      "sources": [
+        "https://www.meetup.com/data-science-dojo-karachi/events/317989423"
       ],
       "extraction": "jsonld"
     },
@@ -269,7 +270,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-17T08:33:34.087079+00:00",
-      "last_checked": "2026-12-31T09:33:17.787449+00:00",
+      "last_checked": "2027-01-01T09:53:58.603260+00:00",
       "sources": [
         "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317858297"
       ],
@@ -298,9 +299,39 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-18T08:25:33.769605+00:00",
-      "last_checked": "2026-12-31T09:33:17.787449+00:00",
+      "last_checked": "2027-01-01T09:53:58.603260+00:00",
       "sources": [
         "https://www.meetup.com/microsoft-reactor-new-york/events/317458699"
+      ],
+      "extraction": "jsonld"
+    },
+    {
+      "id": "63a2f607bf371d0f",
+      "title": "2 Hours to Freedom: Build a Job Hunt AI Agent with Claude",
+      "start": "2027-01-15T03:00:00+05:00",
+      "end": "2027-01-15T04:00:00+05:00",
+      "time_known": true,
+      "venue": "Online",
+      "format": "online",
+      "organizer": "Karachi Startup: Idea to IPO",
+      "description": "There are many groups promoting this event. Our meetup group is participating by promoting this event. This event is organized by Albert's List. This is",
+      "categories": [
+        "AI/ML",
+        "Agents"
+      ],
+      "cost": "Cost not listed",
+      "is_free": null,
+      "student_only": false,
+      "source_url": "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317871140",
+      "source_name": "Meetup",
+      "registration_url": "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317871140/",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
+      "confidence": 90,
+      "first_seen": "2027-01-01T09:53:58.603260+00:00",
+      "last_checked": "2027-01-01T09:53:58.603260+00:00",
+      "sources": [
+        "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317871140"
       ],
       "extraction": "jsonld"
     },
@@ -328,7 +359,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-28T10:35:04.760013+00:00",
-      "last_checked": "2026-12-31T09:33:17.787449+00:00",
+      "last_checked": "2027-01-01T09:53:58.603260+00:00",
       "sources": [
         "https://dev.events/conferences/sycora-ai-hackathon-i-spnx2y"
       ],
@@ -358,7 +389,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-12-26T08:45:52.429796+00:00",
-      "last_checked": "2026-12-31T09:33:17.787449+00:00",
+      "last_checked": "2027-01-01T09:53:58.603260+00:00",
       "sources": [
         "https://luma.com/oce9sxcp"
       ],
@@ -388,7 +419,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-11-23T10:53:07.076192+00:00",
-      "last_checked": "2026-12-31T09:33:17.787449+00:00",
+      "last_checked": "2027-01-01T09:53:58.603260+00:00",
       "sources": [
         "https://dev.events/conferences/teens-in-ai-global-ai-techathon-2027-shape-what-s-next-vaczvswe"
       ],
@@ -449,9 +480,38 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-13T16:08:43.302699+00:00",
-      "last_checked": "2026-12-31T09:33:17.787449+00:00",
+      "last_checked": "2027-01-01T09:53:58.603260+00:00",
       "sources": [
         "https://www.eventbrite.com/e/ai-solutions-for-climate-change-challenges-2026-2027-grades-8-12-tickets-2003606348524"
+      ],
+      "extraction": "jsonld"
+    },
+    {
+      "id": "3a9fce0c54624c9b",
+      "title": "Build It, Launch It, Pitch It: AI Workshop for Job Seekers and Founders",
+      "start": "2027-01-29T04:00:00+05:00",
+      "end": "2027-01-29T05:00:00+05:00",
+      "time_known": true,
+      "venue": "Online",
+      "format": "online",
+      "organizer": "Karachi Startup: Idea to IPO",
+      "description": "There are many groups promoting this event. Our meetup group is participating by promoting this event. This event is organized by Albert's List. This is",
+      "categories": [
+        "AI/ML"
+      ],
+      "cost": "Cost not listed",
+      "is_free": null,
+      "student_only": false,
+      "source_url": "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317699912",
+      "source_name": "Meetup",
+      "registration_url": "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317699912/",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
+      "confidence": 90,
+      "first_seen": "2027-01-01T09:53:58.603260+00:00",
+      "last_checked": "2027-01-01T09:53:58.603260+00:00",
+      "sources": [
+        "https://www.meetup.com/karachi-startup-idea-to-ipo/events/317699912"
       ],
       "extraction": "jsonld"
     },
@@ -508,7 +568,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-13T16:08:43.302699+00:00",
-      "last_checked": "2026-12-31T09:33:17.787449+00:00",
+      "last_checked": "2027-01-01T09:53:58.603260+00:00",
       "sources": [
         "https://www.eventbrite.com/e/finding-hidden-patterns-in-data-tickets-2001190106479"
       ],
@@ -537,7 +597,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-13T16:08:43.302699+00:00",
-      "last_checked": "2026-12-31T09:33:17.787449+00:00",
+      "last_checked": "2027-01-01T09:53:58.603260+00:00",
       "sources": [
         "https://www.eventbrite.com/e/problem-solving-predictive-ai-supervised-machine-learning-in-statistics-tickets-2001224261638"
       ],
@@ -567,7 +627,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed. Confirm access from Pakistan with the organizer.",
       "confidence": 90,
       "first_seen": "2026-12-26T08:45:52.429796+00:00",
-      "last_checked": "2026-12-31T09:33:17.787449+00:00",
+      "last_checked": "2027-01-01T09:53:58.603260+00:00",
       "sources": [
         "https://www.meetup.com/data-science-dojo-karachi/events/317846197"
       ],
