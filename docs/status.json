@@ -1,22 +1,23 @@
 {
   "state": "partial",
-  "last_attempt": "2027-01-01T09:53:58.603260+00:00",
-  "last_success": "2027-01-01T09:53:58.603260+00:00",
-  "message": "21 upcoming events",
+  "last_attempt": "2027-01-02T09:17:39.399770+00:00",
+  "last_success": "2027-01-02T09:17:39.399770+00:00",
+  "message": "27 upcoming events",
   "warnings": [
     "Eventbrite: discovery page unavailable",
-    "Eventbrite: event page unavailable",
     "Facebook: event page unavailable",
     "Gemini extraction unavailable (HTTP 503)",
     "Gemini extraction unavailable (network error)",
     "Gemini model gemini-2.5-flash unavailable; used gemini-3.8-flash",
+    "Gemini rate limit reached",
     "LinkedIn: event page unavailable",
     "Page budget reached; some sources await the next run",
     "Some events retained from earlier checks",
     "instagram.com: event page unavailable",
-    "internationalconferencealerts.com: event page unavailable"
+    "internationalconferencealerts.com: event page unavailable",
+    "oazis.app: event page unavailable"
   ],
   "pages_checked": 39,
-  "llm_calls": 25,
-  "search_credits_reserved": 8
+  "llm_calls": 30,
+  "search_credits_reserved": 16
 }
